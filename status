@@ -7,9 +7,9 @@ source "$ROOT_DIR/utils/source.sh"
 source_modules \
   utils/time.sh \
   utils/network.sh \
-  utils/journal \
-  utils/host \
-  utils/docker
+  utils/journal.sh \
+  utils/host.sh \
+  utils/docker.sh
 
 main() {
   local result=0
